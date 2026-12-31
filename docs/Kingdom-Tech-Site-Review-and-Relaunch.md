@@ -1,6 +1,6 @@
 # Kingdom Tech site — review and relaunch brief
 
-**Prepared 31 December 2026 · review only, nothing deployed · kingdomtech.uk**
+**Prepared 31 December 2026 · relaunched the same evening — see §6**
 
 ---
 
@@ -119,3 +119,28 @@ What it should **not** go back to without a decision: the two promises that died
 3. **Services on the site now**, with prices and a health-check booking — or hold the offer back until Q1 selling starts?
 4. **Home Education and Kingdom Select**: leave off, mention as "exploring", or keep the old "coming soon" badges?
 5. **Who pushes?** Prepare on a branch with a local preview for approval, then owner pushes — or agent commits and pushes to Pages?
+
+---
+
+## 6. What was done — 31 December 2026
+
+Relaunched the same evening, commit `1219d4f`, pushed to `main`, live on GitHub Pages.
+
+**Decisions taken (owner-approved):** the site returns as the umbrella front door with a services section; Kingdom Select stays on hold and Home Education stays off (neither shipped, so neither is promised); prices are deliberately absent — a fixed fee is quoted after a conversation.
+
+**What changed from the May 2026 page:**
+
+- The "no longer operational" notice is gone and the body is restored from `b30e97b`.
+- **KCBible** added as a live product (copy taken from the live site: every chapter, faithful translations, search, original-language words, reflections, no account, no adverts, free forever).
+- **Church Websites** added as a live product card, pointing at `freechurchwebsites.co.uk`.
+- **Kingdom Connect** copy refreshed: church websites, Circles, and the Bible tools now sit in the description rather than only KC's directory role.
+- **Home Education and Kingdom Select removed.** The "Coming Next" band is now "Also live".
+- **New "Work With Us" section**: migration and launch, managed communications, and a free 30-minute digital health check — written as the research's honesty play ("we do not sell websites"), with no prices and no claim of capacity we do not have.
+- Contact reasons and copy updated for the three products; the form itself and its Web3Forms key are unchanged.
+- Title, description, Open Graph and Twitter cards rewritten; `Organization` structured data added.
+- Privacy notice rewritten for the site as it now works (contact form via Web3Forms, hosting logs via GitHub Pages and Cloudflare, no analytics, 24-month retention, ICO route). Terms refreshed with a clause covering paid work and the separate terms of the services.
+- `sitemap.xml` `lastmod` and `README.md` updated.
+
+**Verified live:** 200 at `https://kingdomtech.uk/`; six sections render (hero, apps, work, mission, support, contact); the three product links and Ko-fi resolve; the contact form's client-side validation fires correctly and the select carries the new reasons; privacy and terms serve with the new dates; OG image and robots return 200; no trace of the old notice.
+
+**Still open:** the Web3Forms key (`75987017-…`) needs one live test message; Mercy Flow is not listed on the site (it is a ministry site, not an app) — worth a decision; and `kingdomtech.uk` should be submitted in Search Console now that the page has real content again.
