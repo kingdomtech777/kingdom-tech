@@ -1,40 +1,42 @@
-GitHub Pages static clone of kingdomtech.uk
+# kingdomtech.uk
 
-What this is
-- A minimal static clone of the provided Kingdom Tech UK homepage.
-- The clone keeps visual content and external links but removes server-side WordPress/FluentForm processing.
+The Kingdom Tech UK umbrella site — the front door to the free tools we build
+and run for the Church in the UK:
 
-Files
-- `index.html` — static page (simplified) built from the supplied HTML.
-- `images/` — place any image files you want to host locally here.
-- `.nojekyll` — (optional) prevents GitHub Pages from ignoring files starting with `_`.
+- **Kingdom Connect** — https://kingdomconnect.uk
+- **KCBible** — https://kcbible.com
+- **Free church websites** — https://freechurchwebsites.co.uk
 
-Notes & limitations
-- Dynamic features from the original (FluentForm contact form, admin-ajax endpoints, WordPress REST calls) are not functional in this static copy. To restore form submissions you can:
-  - Replace the form with a Formspree or Netlify Forms endpoint, or
-  - Reconnect the form to a server-side handler.
-- Many CSS/JS assets in the original reference `kingdomtech.uk` CDN/cache paths. This copy leaves those visual assets referenced where possible but uses a simplified inline stylesheet to preserve layout.
+Plus an honest description of the work we do alongside churches (migrations,
+managed communications, and a free digital health check). No prices are
+published here; a fixed fee is quoted after a conversation.
 
-How to publish on GitHub Pages
-1. Initialize repo (if not already):
+## How it is published
 
-```bash
-cd /path/to/kingdom-tech
-git init
-git add .
-git commit -m "Add static site for GitHub Pages"
-# create remote and push as needed
-```
+Plain static HTML on **GitHub Pages**, served from `main` at `kingdomtech.uk`
+(CNAME in the repo, Cloudflare in front of Pages). There is no build step: edit
+a file, commit, push, and Pages serves it within a minute or two.
 
-2. Push and enable GitHub Pages
-- Option A: Push `main`/`master` and set GitHub Pages to serve from the repository root or `main` branch.
-- Option B: Move files into `docs/` and set GitHub Pages to serve from `/docs`.
+## Files
 
-3. If using custom domain (kingdomtech.uk), add `CNAME` with the domain root, and configure DNS accordingly.
+| File | Purpose |
+|---|---|
+| `index.html` | The whole one-page site: hero, apps, work with us, mission, support, contact |
+| `privacy-policy.html` | Privacy notice for this site (contact form, hosting logs) |
+| `terms-of-service.html` | Terms covering this site and the paid work |
+| `sitemap.xml`, `robots.txt` | Search-engine basics — update `lastmod` when the page changes |
+| `images/` | Logo and the Kingdom Connect screenshot used in the OG card |
+| `docs/Kingdom-Tech-Site-Review-and-Relaunch.md` | How the site was retired in June 2026 and brought back in December 2026 |
 
-Next steps I can help with
-- Upload your images into `images/` and I will rewrite `index.html` to reference them locally.
-- Enable a working contact form (Formspree/Netlify) and wire the form to that service.
-- Add a simple CSS/JS asset pipeline and copy over assets from the live site for a closer clone.
+## Editing notes
 
-Tell me which of the next steps you want and whether you will upload images now.
+- The page is one file with an inline stylesheet; design tokens are CSS
+  variables at the top (`--gold`, `--teal`, `--purple`, `--bg`, …).
+- Sections are revealed on scroll by an `IntersectionObserver` (`.reveal` →
+  `.visible`). If a section looks blank in a screenshot, force it with
+  `document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'))`.
+- The contact form posts to **Web3Forms** using the `access_key` hidden input.
+  If the key is rotated, change it in `index.html` only.
+- Keep the copy honest: nothing is promised here that is not live. Home
+  Education and Kingdom Select were promised in 2026 and never shipped; they
+  stay off the site until they exist. Kingdom Select is on hold.

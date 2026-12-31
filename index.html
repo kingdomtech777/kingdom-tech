@@ -3,25 +3,25 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Kingdom Tech UK — Building Apps for the Kingdom of God</title>
-  <meta name="description" content="Kingdom Tech UK builds purposeful apps for the Kingdom of God — connecting churches, equipping families, and celebrating human creativity to the glory of God.">
+  <title>Kingdom Tech UK — Free Bible, Church Directory and Church Websites</title>
+  <meta name="description" content="Kingdom Tech UK builds and runs Kingdom Connect — the free UK church directory and free church websites — and KCBible, the whole Bible free online. Faith meets function.">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="https://kingdomtech.uk/">
   <link rel="icon" href="images/kingdom-tech-logo-dark.png" type="image/png">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Kingdom Tech UK — Building Apps for the Kingdom of God">
-  <meta property="og:description" content="Purposeful apps serving the body of Christ — connecting churches, equipping families, and celebrating human creativity.">
+  <meta property="og:title" content="Kingdom Tech UK — Free Bible, Church Directory and Church Websites">
+  <meta property="og:description" content="A free UK church directory, the whole Bible free online, and a free website for every church — built and run by Kingdom Tech UK.">
   <meta property="og:url" content="https://kingdomtech.uk/">
   <meta property="og:site_name" content="Kingdom Tech UK">
   <meta property="og:image" content="https://kingdomtech.uk/images/kingdomconnect.uk-snapshot.webp">
-  <meta property="og:image:alt" content="Kingdom Connect — Find Your Church and Events">
+  <meta property="og:image:alt" content="Kingdom Connect — the free UK church directory and events platform">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Kingdom Tech UK — Building Apps for the Kingdom of God">
-  <meta name="twitter:description" content="Kingdom Tech UK — purposeful apps serving the body of Christ.">
+  <meta name="twitter:title" content="Kingdom Tech UK — Free Bible, Church Directory and Church Websites">
+  <meta name="twitter:description" content="A free UK church directory, the whole Bible free online, and a free website for every church.">
   <meta name="twitter:image" content="https://kingdomtech.uk/images/kingdomconnect.uk-snapshot.webp">
 
   <!-- Google Fonts -->
@@ -642,6 +642,60 @@
     .delay-2 { transition-delay: 0.20s; }
     .delay-3 { transition-delay: 0.30s; }
 
+    /* — Live cards / teal accents — */
+    .stripe-teal::before { background: linear-gradient(90deg, var(--teal), transparent 70%); }
+    .icon-teal { background: var(--teal-dim); }
+    .pill-teal { background: var(--teal-dim); border: 1px solid var(--teal-border); color: var(--teal); }
+
+    /* ===========================
+       WORK WITH US
+    =========================== */
+    #work { background: var(--bg); }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 22px;
+      margin-top: 48px;
+    }
+
+    .work-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 32px;
+    }
+
+    .work-card h3 { font-size: 1.2rem; margin-bottom: 12px; }
+
+    .work-card p { color: var(--muted); font-size: 0.95rem; line-height: 1.78; }
+
+    .work-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+
+    .work-note {
+      margin-top: 34px;
+      background: var(--surface);
+      border: 1px solid rgba(232,184,75,0.22);
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 24px 28px;
+      color: #c8d4e8;
+      font-size: 0.97rem;
+      line-height: 1.8;
+    }
+
+    .work-note strong { color: var(--gold); }
+
+    .work-cta { text-align: center; margin-top: 40px; }
+
     /* ===========================
        RESPONSIVE
     =========================== */
@@ -827,6 +881,19 @@
       .contact-form-wrap { padding: 24px 20px; }
     }
   </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Kingdom Tech UK",
+    "url": "https://kingdomtech.uk/",
+    "logo": "https://kingdomtech.uk/images/kingdom-tech-logo-dark.png",
+    "slogan": "Faith meets function",
+    "email": "hello@kingdomtech.uk",
+    "description": "Kingdom Tech UK builds and runs free digital tools for the Church in the UK: Kingdom Connect, KCBible, and free church websites.",
+    "sameAs": ["https://kingdomconnect.uk", "https://kcbible.com", "https://freechurchwebsites.co.uk"]
+  }
+  </script>
 </head>
 <body>
 
@@ -840,6 +907,7 @@
     </a>
     <nav>
       <a href="#apps" class="nav-hide-sm">Our Apps</a>
+      <a href="#work" class="nav-hide-sm">Work With Us</a>
       <a href="#mission" class="nav-hide-sm">Mission</a>
       <a href="#contact" class="nav-hide-sm">Contact</a>
       <a href="https://ko-fi.com/kingdomconnect" target="_blank" rel="noopener noreferrer" class="nav-support">Support Us ☕</a>
@@ -858,12 +926,13 @@
       for the <span class="accent-teal">Kingdom</span> of <span class="accent-gold">God</span>
     </h1>
     <p class="hero-sub">
-      Purposeful technology serving the body of Christ — connecting churches,
-      equipping families, and celebrating human creativity to the glory of God.
+      A free UK church directory, the whole Bible free online, and a free website
+      for every church that wants one — built and run by a small team, and offered
+      to the Church with a servant's heart.
     </p>
     <div class="hero-actions">
       <a href="#apps" class="btn btn-primary">Explore Our Apps</a>
-      <a href="#support" class="btn btn-outline">Support the Mission ☕</a>
+      <a href="#work" class="btn btn-outline">Work With Us</a>
       <a href="#contact" class="btn btn-ghost">Get in Touch →</a>
     </div>
   </div>
@@ -881,8 +950,8 @@
       <span class="section-eyebrow">Our Applications</span>
       <h2 class="section-title">Apps Built for Purpose</h2>
       <p class="section-intro">
-        Each application is built with a singular focus — to serve the body of Christ
-        in a meaningful, practical way.
+        Three things, all live, all free: a reviewed directory of Bible-based churches,
+        the whole Bible online, and a real website for every church that wants one.
       </p>
     </div>
 
@@ -895,24 +964,25 @@
         </div>
         <h3>Kingdom Connect</h3>
         <p>
-          The UK's trusted Christian platform — connecting people with Bible-based churches,
-          Christian events, venues, and ministries across the country. Find a church, discover
-          local events, and explore the wider Christian community. Built for the whole Church,
-          free to use, and growing every day.
+          The UK's free Christian platform — a reviewed directory of Bible-based churches,
+          Christian events, ministries and venues, a real website for every church that claims
+          its listing, small groups called Circles, and the Bible study tools below. No account
+          needed to look around, and no charge to be listed.
         </p>
         <div class="app-tags">
           <span class="tag">Church Directory</span>
           <span class="tag">Christian Events</span>
+          <span class="tag">Church Websites</span>
+          <span class="tag">Circles</span>
           <span class="tag">Venues &amp; Ministries</span>
-          <span class="tag">UK-wide</span>
           <span class="tag">Free to use</span>
         </div>
         <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:4px;">
           <a href="https://kingdomconnect.uk" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             Visit Kingdom Connect →
           </a>
-          <a href="https://ko-fi.com/kingdomconnect" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-            ☕ Support on Ko-fi
+          <a href="https://freechurchwebsites.co.uk" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Free websites for churches →
           </a>
         </div>
       </div>
@@ -926,82 +996,154 @@
       </div>
     </div>
 
-    <!-- Coming Next -->
-    <h3 class="coming-heading reveal">Coming Next</h3>
+    <h3 class="coming-heading reveal">Also live</h3>
 
     <div class="apps-grid">
 
-      <!-- Home Education -->
-      <div class="app-card card-stripe stripe-gold reveal delay-1">
-        <div class="app-icon icon-gold">📚</div>
-        <span class="pill pill-gold">In Development</span>
-        <h3>Home Education</h3>
+      <!-- KCBible -->
+      <div class="app-card card-stripe stripe-teal reveal delay-1">
+        <div class="app-icon icon-teal">📖</div>
+        <span class="pill pill-teal">Live Now</span>
+        <h3>KCBible</h3>
         <p>
-          A dedicated platform for Christian home-educating families — bringing
-          curriculum tools, resources, and community together to support the journey
-          of teaching from home, with faith at the centre.
+          The whole Bible, free online — every chapter in faithful translations, with
+          search, original-language words, verse reflections and study tools. No account
+          needed to read, no adverts, no cost — now and always.
         </p>
         <ul class="feature-list">
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(45,212,191,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Curriculum planning &amp; progress tracking
+            Every chapter, in faithful translations
           </li>
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(45,212,191,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Community &amp; resource sharing
+            Hebrew and Greek word studies
           </li>
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(45,212,191,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Faith-centred foundations
+            Reflections shared by the community
           </li>
         </ul>
+        <div style="margin-top:24px;">
+          <a href="https://kcbible.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Read at KCBible →</a>
+        </div>
       </div>
 
-      <!-- Kingdom Select -->
-      <div class="app-card card-stripe stripe-purple reveal delay-2">
-        <div class="app-icon icon-purple">✨</div>
-        <span class="pill pill-purple">Coming Soon</span>
-        <h3>Kingdom Select</h3>
+      <!-- Free church websites -->
+      <div class="app-card card-stripe stripe-gold reveal delay-2">
+        <div class="app-icon icon-gold">⛪</div>
+        <span class="pill pill-gold">Free</span>
+        <h3>Church Websites</h3>
         <p>
-          A creative space for Christian artists and musicians — a platform where
-          every piece of content is entirely human-created. No AI. Just Spirit-led
-          talent, shared on a platform rooted in Christian community and values.
+          Every church that claims its listing on Kingdom Connect can launch a real website
+          — service times, sermons, events, an enquiries inbox and simple analytics — free,
+          on its own kingdomconnect.uk address. No builder fees, no hosting bills.
         </p>
         <ul class="feature-list">
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(167,139,250,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            100% human-created content — verified, no AI
+            Free site for every claimed church
           </li>
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(167,139,250,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Art, music &amp; creative expression
+            Sermons, events and enquiries built in
           </li>
           <li>
             <svg class="check-icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-              <circle cx="8" cy="8" r="8" fill="rgba(167,139,250,0.14)"/>
-              <path d="M5 8l2 2 4-4" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="8" cy="8" r="8" fill="rgba(232,184,75,0.14)"/>
+              <path d="M5 8l2 2 4-4" stroke="#e8b84b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
-            Christian-centred community &amp; principles
+            Six questions to set it up — or pick a template
           </li>
         </ul>
+        <div style="margin-top:24px;">
+          <a href="https://freechurchwebsites.co.uk" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Get a free church website →</a>
+        </div>
       </div>
 
     </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════
+     WORK WITH US
+══════════════════════════════ -->
+<section id="work">
+  <div class="container">
+
+    <div class="reveal">
+      <span class="section-eyebrow">Working With Churches</span>
+      <h2 class="section-title">The Doing, Not the Software</h2>
+      <p class="section-intro">
+        The apps are free and they will stay free. What most churches lack is not a
+        tool — it is someone whose job it is. So we take on a small number of churches
+        each year and do the work alongside them.
+      </p>
+    </div>
+
+    <div class="work-grid">
+
+      <div class="work-card reveal">
+        <span class="work-tag">One-off</span>
+        <h3>Migration &amp; launch</h3>
+        <p>
+          Is your church on an ageing WordPress or Wix site? We rebuild it on Kingdom Connect,
+          bring the sermons and pages across, set up the events and listings, and train
+          one volunteer to keep it going.
+        </p>
+      </div>
+
+      <div class="work-card reveal delay-1">
+        <span class="work-tag">Monthly</span>
+        <h3>Managed communications</h3>
+        <p>
+          Website updates, service times and events kept current, the enquiries inbox
+          answered, a newsletter written and sent, sermons published — and a one-page
+          report each month saying what actually changed.
+        </p>
+      </div>
+
+      <div class="work-card reveal delay-2">
+        <span class="work-tag">No charge</span>
+        <h3>A 30-minute health check</h3>
+        <p>
+          An honest look at your website, listings and communications, with a short list
+          of what to fix first. Sometimes the answer is that you need nothing from us at
+          all — we will say so.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="work-note reveal">
+      <strong>We do not sell websites.</strong> If your church needs one, claim your listing on
+      Kingdom Connect and launch a site free, today. Where the paid polish genuinely helps we
+      will tell you — Church Plus is a small monthly add-on and it is not our revenue.
+      There are no prices on this page: we quote a fixed fee after we have seen what you
+      actually need.
+    </div>
+
+    <div class="work-cta reveal delay-1">
+      <a href="#contact" class="btn btn-primary">Ask for a digital health check →</a>
+    </div>
+
   </div>
 </section>
 
@@ -1027,8 +1169,10 @@
     <p class="mission-body reveal">
       Kingdom Tech exists to build purposeful digital tools that serve the body of
       Christ. Not technology for its own sake — but applications with meaning, built
-      with care, and offered to the Church with a servant's heart. Every line of code,
-      every feature, every decision is made with one question in mind:
+      with care, and offered to the Church with a servant's heart. The Bible is free,
+      the directory is free, and a church's website is free, because the point was
+      never the software. Every line of code, every feature, every decision is made
+      with one question in mind:
       <em>does this serve God's people well?</em>
     </p>
 
@@ -1048,12 +1192,12 @@
   <div class="container">
     <div class="support-card reveal">
       <div class="support-icon">☕</div>
-      <h2>Support Kingdom Connect</h2>
+      <h2>Support the Work</h2>
       <p>
-        Kingdom Connect is free for everyone and always will be — funded entirely
-        by the generosity of the community. If it has been a blessing to you,
-        consider buying a coffee. Every contribution goes directly towards server
-        costs, development, and keeping the platform free for the whole Church.
+        Kingdom Connect, KCBible and the free church websites are free for everyone and
+        always will be — funded entirely by the generosity of the community. If any of it
+        has been a blessing to you, consider buying a coffee. Every contribution goes
+        towards server costs, development, and keeping the whole thing free for the Church.
       </p>
       <a href="https://ko-fi.com/kingdomconnect" target="_blank" rel="noopener noreferrer" class="btn-kofi">
         <!-- Ko-fi cup icon -->
@@ -1080,11 +1224,13 @@
         <span class="section-eyebrow">Get In Touch</span>
         <h2 class="section-title">Say Hello</h2>
         <p class="contact-lead">
-          Whether you have a question about Kingdom Connect, an idea for collaboration,
-          or simply want to say hello — we'd love to hear from you.
+          Whether you have a question about Kingdom Connect or KCBible, need a website
+          for your church, have an idea for collaboration, or simply want to say hello —
+          we would love to hear from you.
         </p>
         <ul class="contact-reasons">
-          <li>💬 Questions about Kingdom Connect</li>
+          <li>💬 Questions about Kingdom Connect or KCBible</li>
+          <li>⛪ A website for your church</li>
           <li>🤝 Collaboration or partnership ideas</li>
           <li>🐛 Bug reports or feature suggestions</li>
           <li>🙏 Prayer requests or encouragement</li>
@@ -1115,9 +1261,12 @@
               <option value="">— Select a reason —</option>
               <option>General Enquiry</option>
               <option>Kingdom Connect</option>
+              <option>KCBible</option>
+              <option>Website for my church</option>
               <option>Collaboration / Partnership</option>
               <option>Bug Report / Feature Request</option>
               <option>Support / Ko-fi</option>
+              <option>Prayer request</option>
               <option>Other</option>
             </select>
           </div>
@@ -1150,8 +1299,10 @@
     <img src="images/kingdom-tech-logo-dark.png" alt="Kingdom Tech UK" class="footer-logo">
     <div class="footer-links">
       <a href="https://kingdomconnect.uk" target="_blank" rel="noopener noreferrer">Kingdom Connect</a>
+      <a href="https://kcbible.com" target="_blank" rel="noopener noreferrer">KCBible</a>
+      <a href="https://freechurchwebsites.co.uk" target="_blank" rel="noopener noreferrer">Free Church Websites</a>
+      <a href="#work">Work With Us</a>
       <a href="#contact">Contact</a>
-      <a href="https://ko-fi.com/kingdomconnect" target="_blank" rel="noopener noreferrer">Support Kingdom Connect</a>
       <a href="privacy-policy.html">Privacy Policy</a>
       <a href="terms-of-service.html">Terms of Service</a>
     </div>
